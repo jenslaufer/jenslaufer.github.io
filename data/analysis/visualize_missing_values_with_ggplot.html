@@ -14,6 +14,7 @@
 <meta property="og:image" content="https://jenslaufer.com/assets/img/missing_values.jpg">
 <meta name="twitter:image" content="https://jenslaufer.com/assets/img/missing_values.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Missing value visualization with tidyverse in R", "description": "A short practical guide how to find and visualize missing data with ggplot2, dplyr, tidyr", "inLanguage": "en", "datePublished": "2019-02-05", "author": {"@type": "Person", "name": "Jens Laufer", "url": "https://jenslaufer.com/menu/about.html"}, "mainEntityOfPage": "https://jenslaufer.com/data/analysis/visualize_missing_values_with_ggplot.html"}</script>
 <link rel="alternate" type="application/atom+xml" title="Jens Laufer" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,7 +47,7 @@ df %&gt;%
 <p>The dataset consists of 11 variables with 2172 rows.</p>
 <h3>Table with missing values</h3>
 <p>You can count the values of missing values for each feature in the dataset:</p>
-<p _="%" endhighlight="endhighlight">{% highlight r %}
+<p _ endhighlight>{% highlight r %}
 missing.values &lt;- df %&gt;%
     gather(key = &ldquo;key&rdquo;, value = &ldquo;val&rdquo;) %&gt;%
     mutate(is.missing = is.na(val)) %&gt;%
@@ -64,7 +65,7 @@ missing.values &lt;- df %&gt;%
 <p><strong>Tables</strong> with their rows and columns  are read by our verbal system. This system is very slow. </p>
 <p><strong>Graphs</strong> interact with our visual system, which is much faster than the verbal system. This is the reason why in most cases you should use graphs instead of tables. </p>
 <p>You can visualize the aggregated data set from above with a simple bar chart in ggplot2:</p>
-<p _="%" endhighlight="endhighlight">{% highlight r %}
+<p _ endhighlight>{% highlight r %}
 missing.values %&gt;%
   ggplot() +
     geom_bar(aes(x=key, y=num.missing), stat = &lsquo;identity&rsquo;) +
@@ -72,7 +73,7 @@ missing.values %&gt;%
   theme(axis.text.x = element_text(angle = 45, hjust = 1))</p>
 <p><img alt="plot of chunk unnamed-chunk-10" src="/figure/source/2019-02-05-visualize_missing_values_with_ggplot/unnamed-chunk-10-1.png" /></p>
 <p>You can improve this plot by calculating the percentages of missing values for each feature. This is more meaningful. The visual appearance can be improved by swapping the axes to make the feature names more readable. Sorting the bars by it&rsquo;s length is another improvement. Proper axis labeling is always a must. The use of the color red as a visual cue for the missing values (=bad) is used as red stands for danger and that you have to act.</p>
-<p _="%" endhighlight="endhighlight">{% highlight r %}
+<p _ endhighlight>{% highlight r %}
 missing.values &lt;- df %&gt;%
   gather(key = &ldquo;key&rdquo;, value = &ldquo;val&rdquo;) %&gt;%
   mutate(isna = is.na(val)) %&gt;%
@@ -98,7 +99,7 @@ levels &lt;-
       coord_flip() +
       labs(title = &ldquo;Percentage of missing values&rdquo;, x =
              &lsquo;Variable&rsquo;, y = &ldquo;% of missing values&rdquo;)</p>
-<p _="%" endhighlight="endhighlight">percentage.plot</p>
+<p _ endhighlight>percentage.plot</p>
 <p><img alt="plot of chunk unnamed-chunk-11" src="/figure/source/2019-02-05-visualize_missing_values_with_ggplot/unnamed-chunk-11-1.png" /></p>
 <p>You aggregate the data in a similar way for this plot as before: Instead of counting you are calculating percentages. The data is then chained to the ggplot visualization part.</p>
 <p>The plot shows you that you have problem in the scraping process with the features for product dimension (dim_x, dim_y, dim_z): Almost 100% of the values are missing. You can see that there is the same amount of missing values for sales.rank, sales and reviews.count. These values seem correlated with each other.</p>
@@ -117,12 +118,12 @@ row.plot &lt;- df %&gt;%
     labs(x = &ldquo;Variable&rdquo;,
            y = &ldquo;Row Number&rdquo;, title = &ldquo;Missing values in rows&rdquo;) +
     coord_flip()</p>
-<p _="%" endhighlight="endhighlight">row.plot</p>
+<p _ endhighlight>row.plot</p>
 <p><img alt="plot of chunk unnamed-chunk-12" src="/figure/source/2019-02-05-visualize_missing_values_with_ggplot/unnamed-chunk-12-1.png" />
 This plot lets you find patterns which cannot be found with our bar chart. You can see links between missing values for different features.</p>
 <p>The missing values for the features sales_rank and and sales are indeed linked to each other. This is what you expect. In the bar chart you could see that reviews_count has about the same percentage of missing values. You would expect a linkage to sales and sales rank. Our second plot shows that there is no linkage, because the value is missing in different rows.</p>
 <p>You can put the two visualizations into one with the gridExtra package. </p>
-<p _="%" endhighlight="endhighlight">{% highlight r %}
+<p _ endhighlight>{% highlight r %}
 grid.arrange(percentage.plot, row.plot, ncol = 2)</p>
 <p><img alt="plot of chunk unnamed-chunk-13" src="/figure/source/2019-02-05-visualize_missing_values_with_ggplot/unnamed-chunk-13-1.png" /></p>
 <h3>Conclusion</h3>

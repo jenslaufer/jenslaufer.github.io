@@ -79,4 +79,8 @@ Ich bin kein Anwalt, und entschieden hat die Frage in meinem Fall niemand. Am 29
 
 ### Wie es weitergeht
 
-Ich lasse es dabei. Der Vertrag läuft bis zum 30. August 2028, dann ist Schluss. Hast du als Selbstständiger oder mit einer kleinen Firma etwas Ähnliches erlebt? Dann [schreib mir](/menu/contact.html), am liebsten mit dem Wortlaut der Antwort.
+Ich habe resigniert. Der Streit hat mich sehr viel Energie gekostet, und ich lasse es jetzt dabei. Der Vertrag läuft bis zum 30. August 2028, dann ist Schluss.
+
+Es ist armselig, mit Kunden so herumzuspringen.
+
+Hast du als Selbstständiger oder mit einer kleinen Firma etwas Ähnliches erlebt? Dann [schreib mir](/menu/contact.html), am liebsten mit dem Wortlaut der Antwort.

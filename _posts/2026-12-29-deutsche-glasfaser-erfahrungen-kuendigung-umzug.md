@@ -1,6 +1,6 @@
 ---
 title: "Deutsche Glasfaser Erfahrungen: Businesstarif und Kündigung bei Umzug"
-subtitle: "Aus meinem Privattarif wurde ein Businesstarif für 124,94 € im Monat. Die Kündigung wegen Umzugs lehnt Deutsche Glasfaser ab. Mein Fall mit allen Zahlen."
+subtitle: "Aus meinem Privattarif wurde ein Businesstarif, der ab dem 13. Monat 124,94 € kostet. Die Kündigung wegen Umzugs lehnt Deutsche Glasfaser ab. Mein Fall mit allen Zahlen."
 tags: Deutsche Glasfaser, Erfahrungen, Kündigung, Umzug, Geschäftskunden, TKG
 categories: entrepreneurship
 layout: post
@@ -56,7 +56,7 @@ Ich ziehe um, und an der neuen Adresse bietet Deutsche Glasfaser meinen Tarif ni
 
 > Da Sie Unternehmer sind, ist die Regelung des § 60 Abs. 1 TKG nicht anwendbar, denn diese räumt nur Verbrauchern ein Sonderkündigungsrecht bei Umzug ein.
 
-In der ersten Fassung dieser Mail stand als Vertragsende noch der Platzhalter „[TT.MM.JJJJ]“. Eine Minute später kam sie erneut, jetzt mit Datum: 30. August 2028. Bliebe es dabei, würde ich von Februar 2027 bis dahin noch rund 1.830 € für einen Anschluss bezahlen, an dem ich nicht mehr wohne.
+In der ersten Fassung dieser Mail stand als Vertragsende noch der Platzhalter „[TT.MM.JJJJ]“. Eine Minute später kam sie erneut, jetzt mit Datum: 30. August 2028. Zu diesem Termin hat Deutsche Glasfaser die Kündigung bestätigt. Von Februar 2027 bis dahin zahle ich noch rund 1.830 € für einen Anschluss, an dem ich nicht mehr wohne.
 
 ### Haben Geschäftskunden ein Sonderkündigungsrecht bei Umzug?
 
@@ -66,7 +66,7 @@ Elf Paragrafen weiter steht aber [§ 71 Abs. 3 TKG](https://www.gesetze-im-inter
 
 Einen solchen Verzicht habe ich nicht erklärt. In meiner Vertragszusammenfassung steht keiner, und in den AGB für Geschäftskunden vom 16. Juli 2026 habe ich auch keinen gefunden. Die Ablehnung erwähnt § 71 mit keinem Wort.
 
-Ich bin kein Anwalt, und entschieden ist der Fall nicht. Am 29. Dezember habe ich widersprochen und um eine Bestätigung bis zum 12. Januar 2027 gebeten. Bleibt es bei der Ablehnung, wende ich mich an die Schlichtungsstelle Telekommunikation der Bundesnetzagentur. Dort können nach [§ 68 TKG](https://www.gesetze-im-internet.de/tkg_2021/__68.html) Endnutzer einen Antrag stellen, wenn sie mit ihrem Anbieter über solche Fragen streiten.
+Ich bin kein Anwalt, und entschieden hat die Frage in meinem Fall niemand. Am 29. Dezember habe ich per Mail widersprochen. Zurück kam eine automatische Antwort, dass Mails an diese Adresse nicht bearbeitet werden. Weiter verfolge ich es nicht. Wer es tun will, kann sich an die Schlichtungsstelle Telekommunikation der Bundesnetzagentur wenden. Dort können nach [§ 68 TKG](https://www.gesetze-im-internet.de/tkg_2021/__68.html) Endnutzer einen Antrag stellen, wenn sie mit ihrem Anbieter über solche Fragen streiten.
 
 ### Was ich heute anders machen würde
 
@@ -79,4 +79,8 @@ Ich bin kein Anwalt, und entschieden ist der Fall nicht. Am 29. Dezember habe ic
 
 ### Wie es weitergeht
 
-Sobald Deutsche Glasfaser antwortet, ergänze ich das hier, auch wenn die Antwort zu meinen Gunsten ausfällt. Hast du als Selbstständiger oder mit einer kleinen Firma etwas Ähnliches erlebt? Dann [schreib mir](/menu/contact.html), am liebsten mit dem Wortlaut der Antwort.
+Ich habe resigniert. Der Streit hat mich sehr viel Energie gekostet, und ich lasse es jetzt dabei. Der Vertrag läuft bis zum 30. August 2028, dann ist Schluss.
+
+Es ist armselig, so mit Kunden umzuspringen.
+
+Hast du als Selbstständiger oder mit einer kleinen Firma etwas Ähnliches erlebt? Dann [schreib mir](/menu/contact.html), am liebsten mit dem Wortlaut der Antwort, die du bekommen hast.

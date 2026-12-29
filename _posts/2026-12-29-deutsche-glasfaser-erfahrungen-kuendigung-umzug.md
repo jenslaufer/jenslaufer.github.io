@@ -66,7 +66,7 @@ Elf Paragrafen weiter steht aber [§ 71 Abs. 3 TKG](https://www.gesetze-im-inter
 
 Einen solchen Verzicht habe ich nicht erklärt. In meiner Vertragszusammenfassung steht keiner, und in den AGB für Geschäftskunden vom 16. Juli 2026 habe ich auch keinen gefunden. Die Ablehnung erwähnt § 71 mit keinem Wort.
 
-Ich bin kein Anwalt, und entschieden hat die Frage in meinem Fall niemand. Am 29. Dezember habe ich per Mail widersprochen. Zurück kam eine automatische Antwort, dass diese Adresse nicht bearbeitet wird. Weiter verfolge ich es nicht. Wer es tun will, kann sich an die Schlichtungsstelle Telekommunikation der Bundesnetzagentur wenden. Dort können nach [§ 68 TKG](https://www.gesetze-im-internet.de/tkg_2021/__68.html) Endnutzer einen Antrag stellen, wenn sie mit ihrem Anbieter über solche Fragen streiten.
+Ich bin kein Anwalt, und entschieden hat die Frage in meinem Fall niemand. Am 29. Dezember habe ich per Mail widersprochen. Zurück kam eine automatische Antwort, dass Mails an diese Adresse nicht bearbeitet werden. Weiter verfolge ich es nicht. Wer es tun will, kann sich an die Schlichtungsstelle Telekommunikation der Bundesnetzagentur wenden. Dort können nach [§ 68 TKG](https://www.gesetze-im-internet.de/tkg_2021/__68.html) Endnutzer einen Antrag stellen, wenn sie mit ihrem Anbieter über solche Fragen streiten.
 
 ### Was ich heute anders machen würde
 
@@ -81,6 +81,6 @@ Ich bin kein Anwalt, und entschieden hat die Frage in meinem Fall niemand. Am 29
 
 Ich habe resigniert. Der Streit hat mich sehr viel Energie gekostet, und ich lasse es jetzt dabei. Der Vertrag läuft bis zum 30. August 2028, dann ist Schluss.
 
-Es ist armselig, mit Kunden so herumzuspringen.
+Es ist armselig, so mit Kunden umzuspringen.
 
-Hast du als Selbstständiger oder mit einer kleinen Firma etwas Ähnliches erlebt? Dann [schreib mir](/menu/contact.html), am liebsten mit dem Wortlaut der Antwort.
+Hast du als Selbstständiger oder mit einer kleinen Firma etwas Ähnliches erlebt? Dann [schreib mir](/menu/contact.html), am liebsten mit dem Wortlaut der Antwort, die du bekommen hast.

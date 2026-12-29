@@ -8,7 +8,7 @@ Reproduces Jekyll's exact URL scheme so every existing URL stays identical:
 
 Run:  .venv/bin/python build.py        # outputs to dist/
 """
-import os, re, shutil, html, datetime, glob
+import os, re, shutil, html, datetime, glob, json
 import yaml
 import markdown as md
 
@@ -112,7 +112,8 @@ def menu_nav():
     return "".join(f'<a href="{u}">{n}</a>' for n, u in MENU)
 
 
-def page(title, body, *, description=None, canonical=None, og_type="website", lead=False, og_image=None):
+def page(title, body, *, description=None, canonical=None, og_type="website", lead=False, og_image=None,
+         lang="en", json_ld=None):
     desc = html.escape(description or DESCRIPTION)
     can = canonical or "/"
     head_title = TITLE + " | " + DESCRIPTION if title == "Home" else f"{title} | {TITLE}"
@@ -120,8 +121,11 @@ def page(title, body, *, description=None, canonical=None, og_type="website", le
     img_tags = (f'\n<meta property="og:image" content="{img_url}">'
                 f'\n<meta name="twitter:image" content="{img_url}">' if img_url else "")
     twitter_card = "summary_large_image" if img_url else "summary"
+    # "</" inside a <script> would end it early
+    ld = json.dumps(json_ld, ensure_ascii=False).replace("</", "<\\/") if json_ld else None
+    ld_tag = f'\n<script type="application/ld+json">{ld}</script>' if ld else ""
     return f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="{lang}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -133,7 +137,7 @@ def page(title, body, *, description=None, canonical=None, og_type="website", le
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{SITE_URL}{can}">
 <meta property="og:site_name" content="{TITLE}">{img_tags}
-<meta name="twitter:card" content="{twitter_card}">
+<meta name="twitter:card" content="{twitter_card}">{ld_tag}
 <link rel="alternate" type="application/atom+xml" title="{TITLE}" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -159,6 +163,19 @@ def page(title, body, *, description=None, canonical=None, og_type="website", le
 </body>
 </html>
 """
+
+
+def blog_posting(p):
+    return {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": p["title"],
+        "description": p["subtitle"] or p["title"],
+        "inLanguage": p["lang"],
+        "datePublished": p["date"].isoformat(),
+        "author": {"@type": "Person", "name": p["author"], "url": SITE_URL + "/menu/about.html"},
+        "mainEntityOfPage": SITE_URL + p["url"],
+    }
 
 
 def date_long(d):
@@ -192,6 +209,7 @@ def build():
             "image": fm.get("image"), "image_subtitle": fm.get("image_subtitle"),
             "html": h, "rt": read_time(h), "author": fm.get("author", AUTHOR),
             "og_image": fm.get("og_image") or fm.get("image"),
+            "lang": fm.get("language") or "en",
         })
     posts.sort(key=lambda p: p["date"], reverse=True)
 
@@ -217,7 +235,7 @@ def build():
 </article>"""
         write(p["url"], page(p["title"], body, description=p["subtitle"] or p["title"],
                              canonical=p["url"], og_type="article", lead=True,
-                             og_image=p["og_image"]))
+                             og_image=p["og_image"], lang=p["lang"], json_ld=blog_posting(p)))
 
     # --- index pagination (/, /page2/, /page3/) ---
     pages = [posts[i:i + PER_PAGE] for i in range(0, len(posts), PER_PAGE)] or [[]]
